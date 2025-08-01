@@ -1,0 +1,15 @@
+# Archivos del sistema operativo
+.DS_Store  (Mac)
+Thumbs.db  (Windows)
+desktop.ini
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Archivos de entorno (nunca subirlos!)
+.env
+*.env
+
+# Backup files
+*.bak
